@@ -28,7 +28,7 @@
     "prettier": "^3.9.10",
     "selenium-webdriver": "^4.51.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.3.7",
     "acorn": "8.17.0"
   },
   "dependencies": {
